@@ -4636,7 +4636,7 @@
       ],
       "answerEyebrow": "Our team",
       "answerH2": "Familiar faces at every visit.",
-      "answer": "Our patient care coordinators answer your calls, book your visits and get you checked in. Our dental hygienist and dental assistant care for you chairside, and our oral surgery assistant supports Dr. Lonergan and Dr. Lucaci during implant and surgery visits at our office at 638 W 39th St in Kansas City.",
+      "answer": "Our patient care coordinators answer your calls, book your visits and get you checked in. Our registered dental hygienist and dental assistant care for you chairside, and our oral surgery assistant supports Dr. Lonergan and Dr. Lucaci during implant and surgery visits at our office at 638 W 39th St in Kansas City.",
       "facts": [
         [
           "Front desk",
@@ -4644,7 +4644,7 @@
         ],
         [
           "Hygiene",
-          "Elena, dental hygienist"
+          "Elena, registered dental hygienist"
         ],
         [
           "Chairside",
@@ -4800,9 +4800,9 @@
   ],
   "people": {
     "elena": [
-      "Elena, Dental Hygienist",
+      "Elena, Registered Dental Hygienist",
       "Elena",
-      "Dental Hygienist",
+      "Registered Dental Hygienist",
       null
     ],
     "konner": [

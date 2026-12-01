@@ -21,7 +21,7 @@ export interface TeamMember {
 export const staff: TeamMember[] = [
   { image: konner, name: "Konner Lawson", role: "Patient Care Coordinator" },
   { image: nichole, name: "Nichole", role: "Patient Care Coordinator" },
-  { image: elena, name: "Elena", role: "Dental Hygienist" },
+  { image: elena, name: "Elena", role: "Registered Dental Hygienist" },
   { image: jen, name: "Jen", role: "Oral Surgery Assistant" },
 ];
 
@@ -39,7 +39,7 @@ export interface PracticePerson extends TeamMember {
   crop?: 'tall' | 'patrick';
 }
 export const practicePeople: PracticePerson[] = [
-  { key: 'elena', image: elena, name: 'Elena', role: 'Dental hygienist', group: 'chairside', doctor: false },
+  { key: 'elena', image: elena, name: 'Elena', role: 'Registered dental hygienist', group: 'chairside', doctor: false },
   { key: 'dynasty', image: dynasty, name: 'Dynasty', role: 'Dental assistant', group: 'chairside', doctor: false },
   { key: 'konner', image: konner, name: 'Konner Lawson', role: 'Patient care coordinator', group: 'front', doctor: false, crop: 'tall' },
   { key: 'nichole', image: nichole, name: 'Nichole', role: 'Patient care coordinator', group: 'front', doctor: false, crop: 'tall' },
