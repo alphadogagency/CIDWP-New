@@ -2,10 +2,9 @@
 import { Image } from "astro:assets";
 import { photos } from "../lib/homepage";
 import { site } from "../lib/site";
-import { staff } from "../lib/team";
-import hunter from "../assets/nov2026/hunter-mcareavy.jpg";
+import { teamPortraits } from "../lib/team";
 import Icon from "./Icon.astro";
-const avatars = [hunter, ...staff.slice(0, 4).map(person => person.image)];
+const avatars = teamPortraits.slice(0, 5).map(person => person.image);
 ---
 <section class="doctors-section section-space" id="doctors" aria-labelledby="doctors-title" data-section="doctors">
   <div class="shell doctors-grid">
@@ -14,7 +13,7 @@ const avatars = [hunter, ...staff.slice(0, 4).map(person => person.image)];
       <figure><Image src={photos.cidwpFrontDesk} alt="The Cosmetic & Implant Dentistry Westport front desk" widths={[450, 750, 1200]} sizes="(min-width: 901px) 28vw, 46vw" loading="lazy" /></figure>
     </div>
     <div class="section-copy" data-reveal><p class="eyebrow">Meet your team</p><h2 id="doctors-title">Get to know<br /><em>your dental team.</em></h2><p>Our Westport team takes the time to hear what matters to you. Whether you’re visiting for a checkup or considering a change to your smile, you’ll have people to talk it through with.</p>
-      <div class="team-introduction"><div class="avatar-row" aria-hidden="true">{avatars.map(photo => <Image src={photo} alt="" widths={[150, 300]} sizes="48px" loading="lazy" />)}</div><p><strong>Dr. Hunter McAreavy</strong><br />and the Westport team</p></div>
+      <div class="team-introduction"><div class="avatar-row" aria-hidden="true">{avatars.map(photo => <Image src={photo} alt="" widths={[150, 300]} sizes="48px" loading="lazy" />)}</div><p><strong>Your Westport team</strong><br />Dental care and oral surgery</p></div>
       <a href={site.doctorsUrl} class="button button-brand">Meet us <Icon /></a>
     </div>
   </div>

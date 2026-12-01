@@ -70,7 +70,7 @@
         "35% 40%"
       ],
       "answerH2": "Everyday care that keeps your smile healthy.",
-      "answer": "General dentistry is the everyday care that keeps your teeth and gums healthy: regular exams, professional cleanings, X-rays, fillings and early treatment before small problems turn into big ones. At Cosmetic & Implant Dentistry Westport, Dr. Hunter McAreavy and our team see patients of every age at our office at 638 W 39th St in Kansas City.",
+      "answer": "General dentistry is the everyday care that keeps your teeth and gums healthy: regular exams, professional cleanings, X-rays, fillings and early treatment before small problems turn into big ones. At Cosmetic & Implant Dentistry Westport, our team sees patients of every age at our office at 638 W 39th St in Kansas City.",
       "facts": [
         [
           "Every 6 months",
@@ -4426,7 +4426,7 @@
         ]
       ],
       "seoTitle": "About Us | Dentist in Westport, Kansas City",
-      "metaDesc": "Meet Cosmetic & Implant Dentistry Westport: Dr. Hunter McAreavy, our on-site oral surgeons and a team that takes the time to explain your options. 638 W 39th St, Kansas City, MO.",
+      "metaDesc": "Meet Cosmetic & Implant Dentistry Westport: general dentistry, on-site oral surgeons and a team that takes the time to explain your options. 638 W 39th St, Kansas City, MO.",
       "name": "About",
       "h1": "About Cosmetic & Implant Dentistry Westport",
       "lede": "General, cosmetic, implant and emergency dentistry in Kansas City, with oral surgeons on site and a team that takes the time to explain your options.",
@@ -4436,7 +4436,7 @@
       ],
       "answerEyebrow": "Who we are",
       "answerH2": "A dental office that does more.",
-      "answer": "Cosmetic & Implant Dentistry Westport is a general, cosmetic, restorative and emergency dental office at 638 W 39th St in Kansas City, MO. Dr. Hunter McAreavy leads general dentistry, and oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci treat patients on site, so checkups, implants and surgery happen under one roof. We care for individuals and families of all ages in a warm, welcoming office.",
+      "answer": "Cosmetic & Implant Dentistry Westport is a general, cosmetic, restorative and emergency dental office at 638 W 39th St in Kansas City, MO. Our team provides general dentistry, and oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci treat patients on site, so checkups, implants and surgery happen under one roof. We care for individuals and families of all ages in a warm, welcoming office.",
       "facts": [
         [
           "All ages",
@@ -4544,21 +4544,21 @@
         ]
       ],
       "seoTitle": "Meet Our Dentists & Oral Surgeons | Westport, Kansas City",
-      "metaDesc": "Meet Dr. Hunter McAreavy, board-certified oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci, and sedation dentist Dr. Shaley Baker at Cosmetic & Implant Dentistry Westport.",
+      "metaDesc": "Meet board-certified oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci and sedation dentist Dr. Shaley Baker at Cosmetic & Implant Dentistry Westport.",
       "name": "Meet the doctors",
       "h1": "Meet our dentists and oral surgeons in Westport, Kansas City",
-      "lede": "A general dentist for everyday care, two board-certified oral surgeons on site and a sedation dentist on select days.",
+      "lede": "Everyday dental care, two board-certified oral surgeons on site and a sedation dentist on select days.",
       "heroPhoto": [
         "A consultation at our Westport office",
         "35% 40%"
       ],
       "answerEyebrow": "Our doctors",
       "answerH2": "Everyday care and surgery, under one roof.",
-      "answer": "Dr. Hunter McAreavy, DDS, leads general dentistry at Cosmetic & Implant Dentistry Westport. Oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci, both certified by the American Board of Oral and Maxillofacial Surgery, treat implant and surgery patients on site at 638 W 39th St in Kansas City. Dr. Shaley Baker provides sedation about 1 to 2 days a month.",
+      "answer": "Cosmetic & Implant Dentistry Westport brings general dentistry and oral surgery together in one office. Oral surgeons Dr. Owen Lonergan and Dr. Patrick Lucaci, both certified by the American Board of Oral and Maxillofacial Surgery, treat implant and surgery patients on site at 638 W 39th St in Kansas City. Dr. Shaley Baker provides sedation about 1 to 2 days a month.",
       "facts": [
         [
-          "4 doctors",
-          "General, surgical and sedation care"
+          "3 doctors",
+          "Surgical and sedation care"
         ],
         [
           "Board certified",
@@ -4570,14 +4570,10 @@
         ],
         [
           "UMKC trained",
-          "Dr. Hunter, Dr. Lonergan and Dr. Lucaci"
+          "Dr. Lonergan and Dr. Lucaci"
         ]
       ],
       "faq": [
-        [
-          "Who is the dentist at Cosmetic & Implant Dentistry Westport?",
-          "Dr. Hunter McAreavy, DDS, leads general dentistry at our office. She earned her Doctor of Dental Surgery from the UMKC School of Dentistry and has a passion for helping patients with dental anxiety."
-        ],
         [
           "Are your oral surgeons board certified?",
           "Yes. Dr. Owen Lonergan and Dr. Patrick Lucaci are both certified by the American Board of Oral and Maxillofacial Surgery, and both hold dental and medical degrees."
@@ -4640,7 +4636,7 @@
       ],
       "answerEyebrow": "Our team",
       "answerH2": "Familiar faces at every visit.",
-      "answer": "Our patient care coordinators answer your calls, book your visits and get you checked in. Our registered dental hygienist and dental assistants care for you chairside, and our oral surgery assistant supports Dr. Lonergan and Dr. Lucaci during implant and surgery visits at our office at 638 W 39th St in Kansas City.",
+      "answer": "Our patient care coordinators answer your calls, book your visits and get you checked in. Our dental hygienist and dental assistant care for you chairside, and our oral surgery assistant supports Dr. Lonergan and Dr. Lucaci during implant and surgery visits at our office at 638 W 39th St in Kansas City.",
       "facts": [
         [
           "Front desk",
@@ -4648,11 +4644,11 @@
         ],
         [
           "Hygiene",
-          "Rachel, registered dental hygienist"
+          "Elena, dental hygienist"
         ],
         [
           "Chairside",
-          "Chrissy and Dynasty, dental assistants"
+          "Dynasty, dental assistant"
         ],
         [
           "Oral surgery",
@@ -4679,49 +4675,6 @@
     }
   },
   "doctors": [
-    {
-      "k": "hunter",
-      "full": "Dr. Hunter McAreavy, DDS",
-      "role": "General Dentist",
-      "short": "Leads general dentistry, with a passion for nervous patients.",
-      "bio": "Dr. Hunter leads general dentistry at our Westport office. She enjoys every part of general dentistry and has a passion for helping patients with dental anxiety, so she explains each step before she starts. She’s from a small town in Missouri and moved back from Colorado after seven years there.",
-      "creds": [
-        [
-          "Education",
-          "Bachelor of Science, University of Missouri. Doctor of Dental Surgery, UMKC School of Dentistry"
-        ],
-        [
-          "Focus",
-          "General dentistry and patients who feel nervous about the dentist"
-        ],
-        [
-          "Outside the office",
-          "Hiking with her Bernese Mountain Dog, Moose, skiing and the outdoors"
-        ]
-      ],
-      "treats": [
-        [
-          "General dentistry",
-          "/services/general-dentistry/"
-        ],
-        [
-          "Teeth cleaning",
-          "/services/teeth-cleaning/"
-        ],
-        [
-          "Fillings",
-          "/services/fillings/"
-        ],
-        [
-          "Emergency dentistry",
-          "/services/emergency-dentist/"
-        ]
-      ],
-      "cta": [
-        "Book with Dr. Hunter",
-        null
-      ]
-    },
     {
       "k": "owen",
       "full": "Dr. Owen Lonergan, MPH, DMD, MD",
@@ -4846,22 +4799,10 @@
     }
   ],
   "people": {
-    "hunter": [
-      "Hunter McAreavy",
-      "Dr. Hunter McAreavy",
-      "General Dentist",
-      null
-    ],
-    "rachel": [
-      "Rachel Converse, Registered Dental Hygienist",
-      "Rachel Converse",
-      "Registered Dental Hygienist",
-      null
-    ],
-    "chrissy": [
-      "Chrissy, Dental Assistant",
-      "Chrissy",
-      "Dental Assistant",
+    "elena": [
+      "Elena, Dental Hygienist",
+      "Elena",
+      "Dental Hygienist",
       null
     ],
     "konner": [
@@ -4904,14 +4845,13 @@
   "teamSets": {
     "general": {
       "people": [
-        "hunter",
-        "rachel",
-        "chrissy",
+        "elena",
+        "dynasty",
         "konner",
         "nichole"
       ],
       "h2": "The team you’ll meet here.",
-      "p": "Dr. Hunter McAreavy leads general dentistry at our Westport office and has a passion for helping patients who feel nervous about the dentist. Whoever you see that day, our hygienists, assistants and care coordinators take the time to explain each step.",
+      "p": "Our Westport team sees patients of every age, including those who feel nervous about the dentist. Whoever you see that day, our hygienist, assistants and care coordinators take the time to explain each step.",
       "quote": true
     },
     "surgical": {
@@ -4929,13 +4869,12 @@
     "sedation": {
       "people": [
         "baker",
-        "hunter",
-        "rachel",
+        "elena",
         "konner",
         "nichole"
       ],
       "h2": "Calm care from a team that gets it.",
-      "p": "Dr. Shaley Baker holds a Missouri Sedation Certification and provides sedation at our Westport location about one to two days a month. Dr. Hunter McAreavy and our team know many patients feel nervous, so we explain every step and never rush you.",
+      "p": "Dr. Shaley Baker holds a Missouri Sedation Certification and provides sedation at our Westport location about one to two days a month. Our team knows many patients feel nervous, so we explain every step and never rush you.",
       "quote": true
     }
   },

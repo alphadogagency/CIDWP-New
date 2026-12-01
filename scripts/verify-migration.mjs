@@ -94,10 +94,10 @@ for (const route of ['/', teamRoute, '/about/meet-the-doctors/']) {
   if (replacedRoutes.has(route)) continue;
   const doc = documents.get(`dist${route}index.html`);
   if (!doc) continue;
-  const people = route === '/about/meet-the-doctors/' ? ['Dr. Owen Lonergan', 'Dr. Patrick Lucaci'] : ['Konner Lawson', 'Nichole', 'Chrissy', 'Rachel Converse', 'Jen', 'Dr. Owen Lonergan', 'Dr. Patrick Lucaci'];
+  const people = route === '/about/meet-the-doctors/' ? ['Dr. Owen Lonergan', 'Dr. Patrick Lucaci'] : ['Konner Lawson', 'Nichole', 'Elena', 'Jen', 'Dr. Owen Lonergan', 'Dr. Patrick Lucaci'];
   const names = [...doc.querySelectorAll('.team-portraits figcaption strong')].map(el => el.textContent);
   for (const name of people) if (!names.includes(name)) fail(route, 'Missing Current Team Member', name);
-  if (/RiAnne/.test(doc.querySelector('main')?.textContent || '')) fail(route, 'Removed Team Member Still Present', 'RiAnne');
+  for (const former of ['RiAnne', 'Rachel Converse', 'Chrissy', 'McAreavy']) if (doc.querySelector('main')?.textContent?.includes(former)) fail(route, 'Removed Team Member Still Present', former);
   for (const name of ['Dr. Owen Lonergan', 'Dr. Patrick Lucaci']) {
     const portrait = [...doc.querySelectorAll('.team-portraits figure')].find(el => el.querySelector('strong')?.textContent === name);
     if (portrait?.querySelector('a')?.getAttribute('href') !== 'https://oralsurgerykc.com/about-us/') fail(route, 'Missing Surgeon Profile Link', name);

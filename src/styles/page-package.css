@@ -89,6 +89,7 @@
 .care-team-grid p { font-size: 12px; line-height: 1.4; margin: 0; }
 .care-team-grid h3 a { display: inline-block; min-height: 30px; }
 .care-team-link { display: flex; flex-direction: column; justify-content: flex-end; padding: 22px; background: rgb(198 167 103 / .3); border-radius: 16px; min-height: 200px; }
+.care-team-grid > article:nth-child(4) + .care-team-link { grid-column: span 2; }
 .care-team-link h3 { font-size: 27px; }
 .care-team-link > span { font-size: 12px; }
 .care-team-quote { margin: 28px 0; padding-top: 24px; border-top: 1px solid rgb(255 255 255 / .2); }
@@ -163,6 +164,7 @@
 .facebook-review p { margin: 0; }
 .review-feedback { text-align: center; }
 .doctor-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 34px 0 20px; }
+@media (min-width: 701px) { .doctor-cards:has(> a:nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .doctor-cards .eyebrow { margin: 20px 0 10px; }
 .doctor-cards h3 { margin-bottom: 14px; }
 .doctor-cards a > p:not(.eyebrow) { font-size: 14px; }
