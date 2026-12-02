@@ -51,6 +51,15 @@ export const serviceLinks = {
   clearBraces: "/services/braces/",
 } as const;
 
+/** Footer neighborhood links: the five existing pages Kyle confirmed on November 30, 2026. */
+export const neighborhoodLinks = [
+  { label: "Prairie Village", href: "/prairie-village-landing/" },
+  { label: "Country Club Plaza", href: "/country-club-plaza-landing/" },
+  { label: "Waldo", href: "/waldo-landing/" },
+  { label: "Westwood", href: "/westwood-landing/" },
+  { label: "Rockhill", href: "/rockhill-landing/" },
+] as const;
+
 export const navigation = [
   { label: "About", links: [
     { label: "About us", href: "/about/" },

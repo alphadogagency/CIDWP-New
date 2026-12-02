@@ -165,6 +165,11 @@ p { margin-bottom: 22px; }
 .footer-columns p { font-size: 15px; margin-bottom: 10px; }
 .footer-columns .footer-link { display: flex; width: fit-content; }
 .footer-link .icon { width: 14px; height: 14px; color: var(--color-brand); }
+.footer-neighborhoods { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 28px; padding: 14px 0; border-top: 1px solid var(--line); }
+.footer-neighborhoods h2 { font-family: var(--font-body); font-size: 16px; font-weight: 700; margin: 0; letter-spacing: 0; }
+.footer-neighborhoods ul { display: flex; flex-wrap: wrap; gap: 0 26px; list-style: none; padding: 0; margin: 0; }
+.footer-neighborhoods a { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; }
+.footer-neighborhoods a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px 25px; padding-top: 25px; border-top: 1px solid var(--line); color: var(--color-muted); font-size: 15px; line-height: 1.6; }
 .footer-bottom p { margin: 0; }
 .footer-bottom nav { display: flex; flex-wrap: wrap; gap: 4px 22px; }
